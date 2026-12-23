@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/amber_comet_9255), committ
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-30 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-30 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-10-30 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-30 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-30 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-10-29 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-10-29 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-10-29 |
