@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/amber_comet_9255), committ
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-10-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-30 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-30 |
-| [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-10-30 |
+| [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-10-30 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-30 |
 | [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-10-29 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-29 |
